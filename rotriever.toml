@@ -2,7 +2,7 @@
 name = "coffilhg/classnametypepairsclientingamecreatableextended"
 author = "Coffilhg"
 content_root = "src"
-version = "745.0.7451137"
+version = "746.0.7461264"
 license = "Unlicense"
 
 [dependencies]

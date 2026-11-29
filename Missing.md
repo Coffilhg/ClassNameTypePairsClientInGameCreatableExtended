@@ -2,9 +2,9 @@
 
 # Run context: "ClientInGame"
 
-Generated using Version 0.745.0.7451137 of Full-API-Dump.json (<https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/d45eb7dfb6102c0133de561a83d51edef154e670/Full-API-Dump.json>)
+Generated using Version 0.746.0.7461264 of Full-API-Dump.json (<https://github.com/MaximumADHD/Roblox-Client-Tracker/blob/cd6df4642aec6ad28609435f60d6fcb3f092adef/Full-API-Dump.json>)
 
-The Version is taken from the name of the commit <https://github.com/MaximumADHD/Roblox-Client-Tracker/commit/d45eb7dfb6102c0133de561a83d51edef154e670>
+The Version is taken from the name of the commit <https://github.com/MaximumADHD/Roblox-Client-Tracker/commit/cd6df4642aec6ad28609435f60d6fcb3f092adef>
 
 ### *Internal Permission is required for this feature.* ~ InternalSyncItem
 ### *ParabolaAdornment may only be instantiated by CoreScripts at this time* ~ ParabolaAdornment
@@ -206,6 +206,7 @@ The Version is taken from the name of the commit <https://github.com/MaximumADHD
 - FeatureMatchingService
 - FeatureMatchingSession
 - FeatureRestrictionManager
+- FeatureSearchParams
 - File
 - FileManagerService
 - FileSyncReplicationService
@@ -364,6 +365,7 @@ The Version is taken from the name of the commit <https://github.com/MaximumADHD
 - PhysicsSettings
 - PinShortcutService
 - PlaceAssetIdsService
+- PlaceSettings
 - PlaceStatsService
 - PlacesService
 - Platform
@@ -626,4 +628,3 @@ The Version is taken from the name of the commit <https://github.com/MaximumADHD
 - WorkspaceAnnotation
 - WorldRoot
 - WrapContentProvider
-- WrapDeformMeshProvider
